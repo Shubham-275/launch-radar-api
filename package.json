@@ -1,0 +1,13 @@
+{
+  "name": "launch-radar-api",
+  "version": "1.0.0",
+  "description": "API backend for Launch Radar - scrapes startup launches and funding data",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18"
+  }
+}
