@@ -240,8 +240,8 @@ function parseFundingAmount(str) {
 }
 
 function formatFunding(millions) {
-  if (millions >= 1000) return `$${(millions / 1000).toFixed(1)}B`;
-  return `$${millions.toFixed(0)}M`;
+  if (millions >= 1000) return `${(millions / 1000).toFixed(1)}B`;
+  return `${millions.toFixed(0)}M`;
 }
 
 function deduplicateDeals(deals) {
